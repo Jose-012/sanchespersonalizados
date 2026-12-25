@@ -153,7 +153,7 @@
   .drawer-item .info .name{font-size:13px; font-weight:500;}
   .drawer-item .info .price{font-size:12px; color:var(--ink-soft);}
   .qty-row{display:flex; align-items:center; gap:8px; margin-top:4px;}
-  .qty-row button{width:22px; height:22px; border-radius:6px; border:1px solid var(--line); background:none; font-size:13px; line-height:1;}
+  .qty-row button:not(.remove-btn){width:22px; height:22px; border-radius:6px; border:1px solid var(--line); background:none; font-size:13px; line-height:1;}
   .qty-row span{font-size:13px; min-width:14px; text-align:center;}
   .remove-btn{font-size:11px; color:var(--ink-soft); text-decoration:underline; background:none; border:none; margin-left:auto;}
   .drawer-foot{padding:16px 20px 20px; border-top:1px solid var(--line);}
